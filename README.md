@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrustGate (Ingenious AI) provides continuous monitoring of MCP server configurations, detecting changes and requiring human re‑approval before agents act. The platform offers free scans, detailed diff reports, and a suite of related AI security tools across its Ingenious AI portfolio, helping organizations maintain compliance and trust in automated decision‑making systems.
+TrustGate (Ingenious AI) offers continuous monitoring of MCP server configurations, detecting changes and requiring human re‑approval before automated agents act. The service provides free one‑time scans, detailed diff reports, and a suite of AI‑driven security tools across the Ingenious AI portfolio. Organizations can maintain compliance and trust in automated decision‑making by pinning baselines, receiving human‑readable diffs for tool‑description changes, and monitoring toxic capability combinations. The platform supports free scans, Pro and Team plans for ongoing monitoring, and integrates with existing security workflows to ensure approved MCP servers remain safe.
 
 **Areas:** Company · Security · AI · Monitoring · Compliance
 
@@ -119,18 +119,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.2** — thin · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 38.6** — thin · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 65.5 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 73.2 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 59.1 |
 
-**Agent readiness 12.8** — agent-aware
+**Agent readiness 16.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,7 +144,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
